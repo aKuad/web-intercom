@@ -1,6 +1,10 @@
 # Web Intercom Documentation Index
 
-![GitHub last commit of main branch](https://img.shields.io/github/last-commit/gikendev/web-intercom/main)
+![GitHub last commit of main branch](https://img.shields.io/github/last-commit/akuad/web-intercom/main)
+
+## [Usage](usage.html)
+
+Usage guide of this app (Built from repository `README.md`)
 
 ## [Modules documentation](modules-doc)
 
